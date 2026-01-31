@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine 💌</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffe6ea;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      width: 90%;
+      max-width: 360px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      color: crimson;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    button {
+      margin: 12px;
+      padding: 14px 24px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 17px;
+      width: 200px;
+    }
+
+    .yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+
+    img {
+      max-width: 220px;
+      margin-top: 15px;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="content">
+    <p>
+      Dear Omolemo 💖<br><br>
+      I know you pretty much hate this day, but I still want to make it special
+      for both of us — because it is.
+    </p>
+
+    <a href="#" onclick="openLetter()">Open</a>
+  </div>
+
+  <script>
+    function openLetter() {
+      document.getElementById("content").innerHTML = `
+        <p>
+          I know you pretty much hate this day, but I still want to make it
+          special for both of us — because it is.
+        </p>
+
+        <h2>Omolemo, will you be my Valentine? 💘</h2>
+
+        <button class="yes" onclick="finalPage()">Yes</button>
+        <button class="yes" onclick="finalPage()">Yes with a smile 😊</button>
+      `;
+    }
+
+    function finalPage() {
+      document.getElementById("content").innerHTML = `
+        <img src="sticker.png" alt="Celebration sticker">
+        <h2>oh yess 😌💖</h2>
+      `;
+    }
+  </script>
+
+</body>
+</html>
